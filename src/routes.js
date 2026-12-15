@@ -7,6 +7,10 @@ import AdminDashboardPage from "./pages/admin/AdminDashboardPage.jsx";
 import UserManagementPage from "./pages/admin/UserManagementPage.jsx";
 import GrammarManagementPage from "./pages/admin/GrammarManagementPage.jsx";
 import VocabularyManagementPage from "./pages/admin/VocabularyManagementPage.jsx";
+import SpeakingManagementPage from "./pages/admin/SpeakingManagementPage.jsx";
+import TryoutManagementPage from "./pages/admin/TryoutManagementPage.jsx";
+import AnalyticsPage from "./pages/admin/AnalyticsPage.jsx";
+import SettingsPage from "./pages/admin/SettingsPage.jsx";
 
 export const routes = {
   "/": App,
@@ -17,6 +21,10 @@ export const routes = {
   "/admin/users": UserManagementPage,
   "/admin/grammar": GrammarManagementPage,
   "/admin/vocabulary": VocabularyManagementPage,
+  "/admin/speaking": SpeakingManagementPage,
+  "/admin/tryout": TryoutManagementPage,
+  "/admin/analytics": AnalyticsPage,
+  "/admin/settings": SettingsPage,
 };
 
 export function resolvePath(rawPath) {

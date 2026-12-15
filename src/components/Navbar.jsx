@@ -31,11 +31,6 @@ function Navbar({ activePage = "home" }) {
       </div>
 
       <div className="navbar-actions">
-        <a href="/admin" className="navbar-admin-button">
-          <ShieldCheck size={17} />
-          Login Admin
-        </a>
-
         <a href="#download" className="navbar-button">
           Download Sekarang
           <ArrowUpRight size={18} />

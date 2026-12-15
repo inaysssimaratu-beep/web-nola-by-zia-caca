@@ -4,7 +4,6 @@ import {
   Users,
   BookOpen,
   Mic,
-  ClipboardList,
   GraduationCap,
   ChartNoAxesCombined,
   Settings,
@@ -14,18 +13,31 @@ import {
 
 import "./AdminDashboardPage.css";
 
+// MENU SIDEBAR
 const menuItems = [
   { label: "Dashboard", icon: LayoutDashboard },
   { label: "User Management", icon: Users },
   { label: "Grammar", icon: BookOpen },
   { label: "Vocabulary", icon: BookOpen },
   { label: "Speaking", icon: Mic },
-  { label: "Quiz Management", icon: ClipboardList },
-  { label: "TOEFL Management", icon: GraduationCap },
+  { label: "Tryout Management", icon: GraduationCap },
   { label: "Analytics", icon: ChartNoAxesCombined },
   { label: "Settings", icon: Settings },
 ];
 
+// ROUTE SETIAP MENU
+const menuRoutes = {
+  Dashboard: "/admin/dashboard",
+  "User Management": "/admin/users",
+  Grammar: "/admin/grammar",
+  Vocabulary: "/admin/vocabulary",
+  Speaking: "/admin/speaking",
+  "Tryout Management": "/admin/tryout",
+  Analytics: "/admin/analytics",
+  Settings: "/admin/settings",
+};
+
+// STATISTIK DASHBOARD
 const statistics = [
   {
     label: "Total Pengguna",
@@ -40,10 +52,10 @@ const statistics = [
     icon: BookOpen,
   },
   {
-    label: "Total Quiz",
-    value: "42",
-    change: "Seluruh kategori",
-    icon: ClipboardList,
+    label: "Paket Tryout",
+    value: "3",
+    change: "Semua paket tes",
+    icon: GraduationCap,
   },
   {
     label: "Speaking Lessons",
@@ -52,14 +64,6 @@ const statistics = [
     icon: Mic,
   },
 ];
-
-// Navigasi setiap menu Admin
-const menuRoutes = {
-  Dashboard: "/admin/dashboard",
-  "User Management": "/admin/users",
-  Grammar: "/admin/grammar",
-  Vocabulary: "/admin/vocabulary",
-};
 
 function AdminDashboardPage() {
   return (
@@ -108,6 +112,7 @@ function AdminDashboardPage() {
         <div className="sidebar-bottom">
 
           <div className="admin-profile">
+
             <div className="profile-avatar">
               A
             </div>
@@ -116,6 +121,7 @@ function AdminDashboardPage() {
               <strong>Administrator</strong>
               <span>Super Admin</span>
             </div>
+
           </div>
 
           <a href="/admin" className="logout-link">
@@ -279,7 +285,7 @@ function AdminDashboardPage() {
             </div>
 
             <div className="activity-row">
-              <span>Quiz baru ditambahkan</span>
+              <span>Paket Tryout baru ditambahkan</span>
               <span>Administrator</span>
               <span className="status-badge">
                 Selesai
